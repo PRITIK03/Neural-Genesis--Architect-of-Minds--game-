@@ -1,6 +1,6 @@
 # 🧠 NeuroPuzzle - Neural Network Puzzle Game.
 
-**Design. Train. Optimize.** An interactive browser-based puzzle game where you build, train, and optimize neural networks to solve increasingly complex challenges. Learn machine learning concepts through hands-on gameplay with stunning 3D visualizations.
+**Design. Train. Optimize.** An interactive browser-based puzzle game where you build, train, and optimize neural networks to solve increasingly complex challenges. Learn machine learning concepts through hands-on gameplay with stunning 3D visualizations
 
 ![React](https://img.shields.io/badge/React-19-blue?logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-blue?logo=typescript)
